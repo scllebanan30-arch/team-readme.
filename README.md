@@ -1,6 +1,6 @@
 # PhenWen
 ## About
-This repository is for our branching and merge conflict activity.
+we are group PhenWen, a team of Grade 9 students.
 ## Members
 | Name                  | Role      | Username     | Profile Link                         |
 |  ----------------     | ------    | ----         | ---------                            |
