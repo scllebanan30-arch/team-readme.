@@ -10,6 +10,12 @@ This repository contains the FA4 project assigned by Sir Kyle, completed by Grou
 - Vs Code
 - Github
 - Google
+## Meeting Schedule
+| Days          | Times |
+|  ------------ | ----- |
+|  Saturday     | Once  |
+|   Sunday      | Twice |
+|   Monday      | Twice |
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
