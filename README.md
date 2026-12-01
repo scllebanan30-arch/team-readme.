@@ -1,4 +1,11 @@
 # PhenWen
+## Table Of Contents
+- [About](#About)
+- [Members](#Members)
+- [Contact](#Contact)
+- [Learning Goals](#Learning-Goals)
+- [Tools We Use](#Tools-We-Use)
+- [Meeting Schedule](#Meeting-Schedule)
 ## About
 This repository contains the FA4 project assigned by Sir Kyle, completed by Group PhenWen, a team of Grade 9 students.
 ## Members
