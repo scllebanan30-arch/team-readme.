@@ -1,6 +1,6 @@
 # PhenWen
 ## About
-This repository is for our branching and merge conflict activity.
+This repository contains the FA4 project of students from 9-cesium assigned by Sir Kyle
 ## Members
 | Name                  | Role      | Username     | Profile Link                         |
 |  ----------------     | ------    | ----         | ---------                            |
