@@ -6,6 +6,10 @@ This repository contains the FA4 project assigned by Sir Kyle, completed by Grou
 |  ----------------     | ------    | ----         | ---------                            |
 | Steewen Colin Lebanan | Student A | Scllebanan30 | https://github.com/scllebanan30-arch | 
 | Stephen Villanueva    | Student B | Zillua.py    | https://github.com/Zillua-py         |
+## Tools We Use
+- Vs Code
+- Github
+- Google
 ## Meeting Schedule
 | Days          | Times |
 |  ------------ | ----- |
