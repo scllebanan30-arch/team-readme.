@@ -1,6 +1,6 @@
 # PhenWen
 ## About
-This repository contains the FA4 project of students from 9-cesium assigned by Sir Kyle
+This repository contains the FA4 project assigned by Sir Kyle, completed by Group PhenWen, a team of Grade 9 students.
 ## Members
 | Name                  | Role      | Username     | Profile Link                         |
 |  ----------------     | ------    | ----         | ---------                            |
@@ -9,6 +9,6 @@ This repository contains the FA4 project of students from 9-cesium assigned by S
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
-- Coding "efficiently"
+- Coding **efficiently**
 - Get along with Stoewen
 - Develop systems
